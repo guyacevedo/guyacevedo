@@ -1,4 +1,4 @@
-## Hola 👋 soy [Guy Acevedo](https://portfolio-733a3.web.app/)
+## Hola 👋 soy [Guy Acevedo](https://guyacevedo.dev/)
 
 ### Ingeniero de Sistemas | Desarrollador Full Stack · Angular · Java/Spring Boot · PHP/WordPress
 
@@ -8,7 +8,7 @@ Integro agentes de IA en el desarrollo, las pruebas y la documentación, y valid
 
 📍 Magangué, Colombia · Disponible para trabajo remoto, híbrido o presencial
 
-[![Portafolio](https://img.shields.io/badge/Portafolio-2D5BFF?style=flat-square&logo=firebase&logoColor=white)](https://portfolio-733a3.web.app/)
+[![Portafolio](https://img.shields.io/badge/Portafolio-2D5BFF?style=flat-square&logo=firebase&logoColor=white)](https://guyacevedo.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/guyacevedo/)
 [![Correo](https://img.shields.io/badge/Correo-C14438?style=flat-square&logo=gmail&logoColor=white)](mailto:guy.acevedoa@gmail.com)
 
