@@ -1,90 +1,94 @@
-## Hola 👋 soy [Guy Acevedo](https://guyacevedo.github.io/)
+## Hola 👋 soy [Guy Acevedo](https://portfolio-733a3.web.app/)
 
-### Desarrollador Full Stack | Especialista en FrontEnd Angular 🧑‍💻
+### Ingeniero de Sistemas | Desarrollador Full Stack · Angular · Java/Spring Boot · PHP/WordPress
 
-Ingeniero de Sistemas egresado de la Corporación Universitaria del Caribe (CECAR).<br>
-Desarrollador Full Stack con más de 4 años de experiencia en FrontEnd y 5 años en Backend, especializado en la
-creación de interfaces modernas, escalables y centradas en el usuario utilizando Angular e Ionic. Domino
-tecnologías como TypeScript, JavaScript, HTML y CSS, y complemento mi perfil con experiencia sólida en PHP, Java,
-SQL y NodeJS.
-> Mi enfoque combina arquitectura modular, automatización CI/CD, pruebas automatizadas y colaboración efectiva
-con equipos multidisciplinarios. Me apasiona construir soluciones completas que integren diseño, funcionalidad y
-rendimiento, aplicando buenas prácticas como TDD, principios SOLID y metodologías ágiles.
+Tengo más de 4 años creando aplicaciones web. Mi fuerte es **Angular**: casi 3 años a cargo de micro-frontends con single-spa para una plataforma de banca digital. También trabajo el backend con **Java/Spring Boot** y **PHP**, y me encargo de la infraestructura: Docker, VPS, cPanel y CI/CD.
 
-### ⚡️ &nbsp;FrontEnd
+Integro agentes de IA en el desarrollo, las pruebas y la documentación, y valido siempre lo que generan.
 
+📍 Magangué, Colombia · Disponible para trabajo remoto, híbrido o presencial
 
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=plastic&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=plastic&logo=css3&logoColor=white)
-![SASS](https://img.shields.io/badge/-SASS-CC6699?style=plastic&logo=sass&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=plastic&logo=JavaScript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-13009B?style=plastic&logo=TypeScript&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=plastic&logo=bootstrap&logoColor=white)
-![Json](https://img.shields.io/badge/json-5E5C5C?style=plastic&logo=json&logoColor=white)
+[![Portafolio](https://img.shields.io/badge/Portafolio-2D5BFF?style=flat-square&logo=firebase&logoColor=white)](https://portfolio-733a3.web.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/guyacevedo/)
+[![Correo](https://img.shields.io/badge/Correo-C14438?style=flat-square&logo=gmail&logoColor=white)](mailto:guy.acevedoa@gmail.com)
 
-### 💻 &nbsp;BackEnd
+### 🚀 &nbsp;Proyectos destacados
 
-![Bash](https://img.shields.io/badge/GNU%20Bash-4EAA25?style=plastic&logo=GNU%20Bash&logoColor=white)
-![Java](https://img.shields.io/badge/-JAVA-F30F00?style=plastic&logo=Java&logoColor=white)
-![PHP](https://img.shields.io/badge/-PHP-AF3CFF?style=plastic&logo=PHP&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-007717?style=plastic&logo=MySQL&logoColor=white)
-![noSQL](https://img.shields.io/badge/-noSQL-0067C8?style=plastic&logo=MongoDB&logoColor=white)
+**Páginas web para 10 hoteles de Mompox** · Cámara de Comercio de Magangué, 2026<br>
+Plantilla propia en WordPress con 9 diseños configurables, sitios en español e inglés, 32 videos de ayuda y capacitación a cada hotel.<br>
+`WordPress` `PHP` `JavaScript` `Bash` `WP-CLI` · [Ver un sitio publicado](https://casaisabelitahotel.com)
 
-### 📚 &nbsp;Frameworks and Libraries
+**Plataforma digital de Comercializadora Neymar** · 2025 – hoy<br>
+Sitio web, PWA de gestión pesquera con modo sin conexión y punto de venta.<br>
+`Angular 21` `Ionic` `Spring Boot` `PostgreSQL` `Firebase` `Docker` · [Ver el sitio](https://comercializadora-neymar.com)
 
-![Spring](https://img.shields.io/badge/-Spring-339933?style=plastic&logo=Spring&logoColor=white)
-![JQuery](https://img.shields.io/badge/-JQuery-0067C8?style=plastic&logo=JQuery&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=plastic&logo=node.js&logoColor=white)
-![Angular](https://img.shields.io/badge/-Angular-red?style=plastic&logo=Angular&logoColor=white)
-![Ionic](https://img.shields.io/badge/-Ionic-0067C8?style=plastic&logo=Ionic&logoColor=white)
-![Laravel](https://img.shields.io/badge/-Laravel-F30F00?style=plastic&logo=Laravel&logoColor=white)
-![CodeIgniter](https://img.shields.io/badge/-CodeIgniter-E34F26?style=plastic&logo=CodeIgniter&logoColor=white)
+**Préstamos en una plataforma de banca digital** · Efficode S.A.S, 2022 – 2025<br>
+Micro-frontends de préstamos y cuotificaciones, migrados de Angular 12 a 16. El código es confidencial.<br>
+`Angular` `single-spa` `RxJS` `Keycloak` `GitLab CI/CD`
 
-### 🛠️ &nbsp;Tools and Platforms
-![Git](https://img.shields.io/badge/-Git-E34F26?style=plastic&logo=Git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-001930?style=plastic&logo=GitHub&logoColor=white)
-![Spring Tools Suite](https://img.shields.io/badge/-SpringToolsSuite-339933?style=plastic&logo=Spring+boot&logoColor=white)
-![Eclipse](https://img.shields.io/badge/-Eclipse-001930?style=plastic&logo=Eclipse&logoColor=white)
-![VSCode](https://img.shields.io/badge/-VSCode-0067C8?style=plastic&logo=VisualStudioCode&logoColor=white)
-![Andoid Studio](https://img.shields.io/badge/-AndoidStudio-007717?style=plastic&logo=AndroidStudio&logoColor=white)
-![Firebase](https://img.shields.io/badge/-Firebase-F7DF1E?style=plastic&logo=Firebase&logoColor=black)
-![IntelliJ IDEA](https://img.shields.io/badge/-IntelliJIDEA-001930?style=plastic&logo=IntelliJIDEA&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-0067C8?style=plastic&logo=Docker&logoColor=white)
+### ⚡️ &nbsp;Frontend
+
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=flat-square&logo=reactivex&logoColor=white)
+![single-spa](https://img.shields.io/badge/single--spa-2F74C0?style=flat-square)
+![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=flat-square&logo=ionic&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0E7490?style=flat-square&logo=tailwindcss&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white)
+
+### 💻 &nbsp;Backend y datos
+
+![Java](https://img.shields.io/badge/Java_21-437291?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
+
+### 🛠️ &nbsp;DevOps y calidad
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![GitLab CI/CD](https://img.shields.io/badge/GitLab_CI%2FCD-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white)
+![nginx](https://img.shields.io/badge/nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
+![JUnit 5](https://img.shields.io/badge/JUnit_5-25A162?style=flat-square&logo=junit5&logoColor=white)
 
 ### 🧑‍💻 &nbsp;Experiencia
 
-Desarrollador Senior FrontEnd<br>
-Efficode S.A.S – Sector Tecnológico | Enero 2022 – Actualidad<br>
-* Desarrollo FrontEnd en proyecto Fintech enfocado en microcréditos y préstamos personales
-* Arquitectura basada en MicroFrontEnds encapsulados en un contenedor raíz
-* Responsable del desarrollo y mantenimiento de módulos MFE: nuevas funcionalidades, actualizaciones, pruebas automatizadas e integración continua
-* Aplicación de TDD con Jest y Karma para asegurar calidad de código
-* Colaboración con analistas técnicos, líderes de producto, desarrolladores Backend, QA y stakeholders
-* Participación activa en procesos CI/CD con Docker, GitLab, SonarQube y Rundeck
-* Trabajo bajo metodologías ágiles y scrum
-* Uso de herramientas como Figma, Jira y Microsoft Teams para alinear criterios visuales y funcionales<br>
-Stack tecnológico: Angular (v12–v15), Jest, Karma, Docker, SonarQube, Rundeck, GitLab, Jira, Microsoft Teams, Figma
+**Profesional de Desarrollo, Administración y Soporte Web**<br>
+Cámara de Comercio de Magangué, proyecto TURISTIC | Octubre 2026 – Diciembre 2026
+* Desarrollo, publicación y entrega de los sitios web de 10 hoteles de Mompox
+* Publicación en 10 hostings: DNS, SSL, correo, seguridad y copias, con montaje y verificación automatizados
 
-Desarrollador Full Stack PHP<br>
-CRÉDITOS BERPAR S.A.S – Sector financiero | Junio 2021 – Diciembre 2021<br>
-* Desarrollo de BERPAR, plataforma contable escalable para operaciones financieras
-* Diseño de componentes FrontEnd con jQuery para mejorar la usabilidad
-* Desarrollo Backend en PHP con CodeIgniter, enfocado en eficiencia y escalabilidad
-* Aplicación de principios SOLID y librerías reutilizables para estandarización de código
-* Supervisión del despliegue en producción, optimizando rendimiento y disponibilidad
-* Trabajo bajo metodología RUP para entregas estructuradas y de alta calidad<br>
-Stack tecnológico: PHP, MySQL, jQuery, CodeIgniter
+**Desarrollador Full Stack y Responsable de TI**<br>
+Comercializadora Neymar | Diciembre 2025 – Actualidad
+* Sitio web en Angular 21 con SSR y PWA con Ionic y Firebase
+* Punto de venta con Spring Boot, PostgreSQL y Angular, y despliegue continuo con GitHub Actions y Docker
 
-### 🧐 &nbsp;Idiomas
+**Desarrollador Frontend Angular (semi senior)**<br>
+Efficode S.A.S, remoto | Enero 2022 – Septiembre 2025
+* Responsable de los micro-frontends de préstamos y cuotificaciones de una plataforma de banca digital
+* Integración con microservicios Java, y autenticación con Keycloak y OTP
+* Pruebas automatizadas que redujeron en 32 % los errores en producción
 
-• Españo (Nativo)<br>
-• Inglés (Básico - B1)
+**Desarrollador Full Stack y Soporte Técnico**<br>
+Independiente | Junio 2020 – Noviembre 2021
+* Sistemas a la medida en Java, PHP (CodeIgniter) y MySQL: punto de venta, inventario y gestión de créditos
 
-### 📬 &nbsp;Contacto
+### 🎓 &nbsp;Formación
 
-[![Website Badge](https://img.shields.io/badge/-https://guyacevedo.github.io-black?style=plastic&logo=InternetExplorer&logoColor=white&link=https://guyacevedo.github.io/)](https://guyacevedo.github.io/)
-[![Linkedin Badge](https://img.shields.io/badge/-guyacevedo-blue?style=plastic&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/guyacevedo/)](https://www.linkedin.com/in/guyacevedo/)
-[![Twitter Badge](https://img.shields.io/badge/guyacevedo_-1DA1F2?style=plastic&logo=twitter&logoColor=white&link=https://twitter.com/guyacevedo_)](https://twitter.com/guyacevedo_)
-[![Gmail Badge](https://img.shields.io/badge/-guy.acevedoa@gmail.com-c14438?style=plastic&logo=Gmail&logoColor=white&link=mailto:guy.acevedoa@gmail.com)](mailto:guy.acevedoa@gmail.com)
-[![Facebook Badge](https://img.shields.io/badge/-guyacevedo-blue?style=plastic&logo=facebook&logoColor=white&link=https://www.instagram.com/guyacevedo/)](https://www.instagram.com/guyacevedo/)
-[![Instagram Badge](https://img.shields.io/badge/-guyacevedo-purple?style=plastic&logo=instagram&logoColor=white&link=https://www.facebook.com/guyacevedo/)](https://www.instagram.com/guyacevedo/)
+* Ingeniería de Sistemas · CECAR, 2021 · Matrícula profesional COPNIA vigente
+* Diplomado en Gestión de Tecnologías de la Información · CECAR, 2021
+* Ruta Desarrollo Frontend con Angular · Platzi, 2026
+* Español nativo · Inglés B1 certificado
